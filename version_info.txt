@@ -1,140 +1,140 @@
 # (Cheat) Asteroid Landing Position Override
-akarnokd.theplanetcraftermods.cheatasteroidlandingposition=1.0.0.36|8Z7ziJL50W8C/i/0Ie3TLkWAn0xOatrPsbJBQTSQIPg=|(Cheat) Asteroid Landing Position Override
+akarnokd.theplanetcraftermods.cheatasteroidlandingposition=1.0.0.36|FUhSHoochThC5et87KoEaJa5COWmh3AH0I8RAzAu/IM=|(Cheat) Asteroid Landing Position Override
 # (Cheat) Auto Consume Oxygen-Water-Food
-akarnokd.theplanetcraftermods.cheatautoconsume=1.0.0.39|OSbftxMdO4fMfI1JFKOfRSxtUDQnQTInXUNuyeoa6KU=|(Cheat) Auto Consume Oxygen-Water-Food
+akarnokd.theplanetcraftermods.cheatautoconsume=1.0.0.39|BZsL52px5CNAiTqwbGBZUtsXtpS2DzhuJ7VKXcvBIuo=|(Cheat) Auto Consume Oxygen-Water-Food
 # (Cheat) Auto Grab and Mine
-akarnokd.theplanetcraftermods.cheatautograbandmine=1.0.0.45|2obIGPyPek/+bcTl+WMdMeShnJ9zex4635BALSUtqCo=|(Cheat) Auto Grab and Mine
+akarnokd.theplanetcraftermods.cheatautograbandmine=1.0.0.45|MpvjrLON2n5AnIfCFFbRRIbdEg6ABzZAwmBBKViABlU=|(Cheat) Auto Grab and Mine
 # (Cheat) Automatically Harvest Food n Algae
-akarnokd.theplanetcraftermods.cheatautoharvest=1.0.0.53|uUiHHemuwR3hrELX+i32LVzI18NUPIuU5rG/gcVqiiA=|(Cheat) Automatically Harvest Food n Algae
+akarnokd.theplanetcraftermods.cheatautoharvest=1.0.0.53|TkON4A1lL0zIaBlQ3e4wqTNF2DaIegspoyqfnBPa/dw=|(Cheat) Automatically Harvest Food n Algae
 # (Cheat) Auto Launch Rockets
-akarnokd.theplanetcraftermods.cheatautolaunchrocket=1.0.0.31|fVHr2NtcMILHMSIUsltLoct3qGOGWREVawiYfAD6iKw=|(Cheat) Auto Launch Rockets
+akarnokd.theplanetcraftermods.cheatautolaunchrocket=1.0.0.31|c7HbLBxvCywPwNS26ePzfoog15A/meL9/KU0Lt8zgHo=|(Cheat) Auto Launch Rockets
 # (Cheat) Auto Sequence DNA
-akarnokd.theplanetcraftermods.cheatautosequencedna=1.0.0.51|wSW6nGdQDIGQspE2Ed4aerHoFnB9N0jYNuXvWrNHQr8=|(Cheat) Auto Sequence DNA
+akarnokd.theplanetcraftermods.cheatautosequencedna=1.0.0.51|8Zw8l++/HUzaVGTunLeSSAFBIjMtbLaZMARsFSunBNk=|(Cheat) Auto Sequence DNA
 # (Cheat) Auto Store
-akarnokd.theplanetcraftermods.cheatautostore=1.0.0.37|mpQnFEMhfJKVUI1JRGQd/yi7OhD21PSp7mpsVeYFPjM=|(Cheat) Auto Store
+akarnokd.theplanetcraftermods.cheatautostore=1.0.0.37|5uv5osHI1yxuaYlT9WNMCrIx/smT7dXpuofsbyNrIuI=|(Cheat) Auto Store
 # (Cheat) Craft From Nearby Containers
-akarnokd.theplanetcraftermods.cheatcraftfromnearbycontainers=1.0.0.98|9ifJuJagtUieWsawaAyioQXhtXyyF6Fzcv+dFRhs9vo=|(Cheat) Craft From Nearby Containers
+akarnokd.theplanetcraftermods.cheatcraftfromnearbycontainers=1.0.0.98|uqgRNai6AFOUZbf8H4fvXH9wRy1d7oaKpsnURFGu8To=|(Cheat) Craft From Nearby Containers
 # (Cheat) Inventory Stacking
-akarnokd.theplanetcraftermods.cheatinventorystacking=1.0.2.33|Diwc6BCkNobZQXtCoe1KNS2vPGjO43iGrtUTDrEDqdg=|(Cheat) Inventory Stacking
+akarnokd.theplanetcraftermods.cheatinventorystacking=1.0.2.33|Y1hOzxCsQsOq8H0G7EdC+XXeJVg5Jh7MwBt620AJeTE=|(Cheat) Inventory Stacking
 # (Cheat) Machines Deposit Into Remote Containers
-akarnokd.theplanetcraftermods.cheatmachineremotedeposit=1.0.0.60|WgoBnn9YpmWlbrZKTqgesHhrRE1uybbW6mkw1qLJOsQ=|(Cheat) Machines Deposit Into Remote Containers
+akarnokd.theplanetcraftermods.cheatmachineremotedeposit=1.0.0.60|a6/SocP5GULXhA0xL8froqDlbLkjSvmmYv+G+Wnfa58=|(Cheat) Machines Deposit Into Remote Containers
 # (Cheat) Minimap
-akarnokd.theplanetcraftermods.cheatminimap=1.0.0.87|INseH7jmZTEhRN/0jeT51UD2lDvkzRE32OEDWkEyiIs=|(Cheat) Minimap
+akarnokd.theplanetcraftermods.cheatminimap=1.0.0.87|upLPLxcB6fb32D9SdNqQSoFhPCyHiFzPK3Tbzz/g0Q0=|(Cheat) Minimap
 # (Cheat) More Trade
-akarnokd.theplanetcraftermods.cheatmoretrade=1.0.0.29|B+4O31RS6UtYwXp8O5mge25fP6oXh4wHo7h4npx9p+s=|(Cheat) More Trade
+akarnokd.theplanetcraftermods.cheatmoretrade=1.0.0.29|tZHivesMuNi82tplSRkdbZ+PcoVAGIsTUW6oEUFOdok=|(Cheat) More Trade
 # (Cheat) Highlight Nearby Resources
-akarnokd.theplanetcraftermods.cheatnearbyresourceshighlight=1.0.0.56|4D6BnbUnzZj8M3ApJ9yD8G39ARTvLI0ZopwLvrDUBZM=|(Cheat) Highlight Nearby Resources
+akarnokd.theplanetcraftermods.cheatnearbyresourceshighlight=1.0.0.56|DUeocyrYzwJd2VON877pWG3AnPj/kyfJAoL5L/ecHOA=|(Cheat) Highlight Nearby Resources
 # (Cheat) Hide Water in Photomode
-akarnokd.theplanetcraftermods.uiphotomodehidewater=1.0.0.33|1vJGtzS64epS8WdkmQiIC5s7GCa8lsaA5Vo2KmOJyWM=|(Cheat) Hide Water in Photomode
+akarnokd.theplanetcraftermods.uiphotomodehidewater=1.0.0.33|nHSoUgN246D1pO55SZ/Zu6DtwfCY6NqYuVuo0OpNZ48=|(Cheat) Hide Water in Photomode
 # (Cheat) Recyclers Deposit Into Remote Containers
-akarnokd.theplanetcraftermods.cheatrecyclerremotedeposit=1.0.0.43|l/N4Nfx7aezQSOPFbl7b5NrphGMdBsyoFx8yy8QaBQ4=|(Cheat) Recyclers Deposit Into Remote Containers
+akarnokd.theplanetcraftermods.cheatrecyclerremotedeposit=1.0.0.43|QemKMc8iL0cUcUPY+3RF9fpNNEuRukmelIKnZ2Uegy4=|(Cheat) Recyclers Deposit Into Remote Containers
 # (Cheat) Wreck Map
-akarnokd.theplanetcraftermods.cheatwreckmap=1.0.0.26|lu1gHt64E9lPAhZ0g5AGQqWP/Idsj9IFp81GU8IY8cA=|(Cheat) Wreck Map
+akarnokd.theplanetcraftermods.cheatwreckmap=1.0.0.26|R1IBEpLLT5crRXybi3lHQ+frNVkto2FHFHlEQs0IbYU=|(Cheat) Wreck Map
 # (Feat) Command Console
-akarnokd.theplanetcraftermods.featcommandconsole=1.0.1.59|/AXVKXJkR0FQqpz6StaFxokCFr2YKDnylY4ZYp3eD04=|(Feat) Command Console
+akarnokd.theplanetcraftermods.featcommandconsole=1.0.1.59|nAXxpWLBAzvJ4I+E6lbqHMecrYySVHBjks5AH0zwvKY=|(Feat) Command Console
 # (Feat) Flatlands
-akarnokd.theplanetcraftermods.featflatlands=1.0.0.19|IeHQL5MeZ4eUa8BcJI2nl/2oSvCNRLQWSckNqD0j0KM=|(Feat) Flatlands
+akarnokd.theplanetcraftermods.featflatlands=1.0.0.19|vaqNlDS5VjyBNBC/eTDsAMqe7pwlaSgW6BRNai60MNk=|(Feat) Flatlands
 # (Feat) Space Cows
-akarnokd.theplanetcraftermods.featspacecows=1.0.0.47|sfz+Q9m8lx8RMC8EqBmRp36LQu6d6v3BVERPij5pwqQ=|(Feat) Space Cows
+akarnokd.theplanetcraftermods.featspacecows=1.0.0.47|f31iUaiaePQN1/L2ik9T7DhM8d1N07lAE6rOwQ8Xf40=|(Feat) Space Cows
 # (Feat) Technicians Exile
-akarnokd.theplanetcraftermods.feattechniciansexile=0.1.0.56|Ee7pzY8YTj/8rYFY9ljHEdN1535FaRqtzP7/uHNrEQg=|(Feat) Technicians Exile
+akarnokd.theplanetcraftermods.feattechniciansexile=0.1.0.56|ViDI4w32rTq/UEPXcvvdcCyHxOUP15eOMV8g3z3QmdE=|(Feat) Technicians Exile
 # (Fix) Unofficial Patches
-akarnokd.theplanetcraftermods.fixunofficialpatches=1.0.0.85|GO7SkAw+R5VMNuGp+NFymQt5gBJCgpiboTSNZYP0Rv8=|(Fix) Unofficial Patches
+akarnokd.theplanetcraftermods.fixunofficialpatches=1.0.0.85|zlk9eOxMuIfnGV+BZljIqiyOBG8kGg2DLEd67U9c3Es=|(Fix) Unofficial Patches
 # (Item) Rods
-akarnokd.theplanetcraftermods.itemrods=1.0.0.26|db+stwNTROTLPZWQJtl+irN/LaiQ9w86y6hgEGwsQyw=|(Item) Rods
+akarnokd.theplanetcraftermods.itemrods=1.0.0.26|juFS86N2KaRQlCKDR2g47BSaYmh4snJu304AEhfBeyI=|(Item) Rods
 # (Lathrey) Auto Move
-akarnokd.theplanetcraftermods.lathreyautomove=1.0.0.30|ISjRKSLh4y4x7cAQjDlyMd4REEBk2Gt0c+i8wNdqPZw=|(Lathrey) Auto Move
+akarnokd.theplanetcraftermods.lathreyautomove=1.0.0.30|pVZGKiDQNzdvw09fxBnCbPGtfFPDb3DY7Wk0KAF84ZM=|(Lathrey) Auto Move
 # (Lathrey) Disable Build Constraints
-akarnokd.theplanetcraftermods.lathreydisablebuildconstraints=1.0.0.30|NeYe1wdTP0AO/GsuHam+0Lu4oQY+ws+AN7IHkmpcib4=|(Lathrey) Disable Build Constraints
+akarnokd.theplanetcraftermods.lathreydisablebuildconstraints=1.0.0.30|xb6p2UEwRRyGGup36dBk3RSxwu6X9HkyqmVWIfNDzuw=|(Lathrey) Disable Build Constraints
 # (Lib) Common tools for other mods
-akarnokd.theplanetcraftermods.libcommon=1.0.0.0|HAwt+ZvvFXmCgo8ZVB8WudqrIIxIiGRXcr1eqpXXED0=|(Lib) Common tools for other mods
+akarnokd.theplanetcraftermods.libcommon=1.0.0.0|sGvCygI3oFi6EvmgQaxNp9i4FmrHioZWdZtAdg2Be7Q=|(Lib) Common tools for other mods
 # (Misc) Customize Flashlight
-akarnokd.theplanetcraftermods.misccustomizeflashlight=1.0.0.24|YxY8ZMADPHNxXNnOu45uOgIvVs8MEC5Rh1hvgogH4ko=|(Misc) Customize Flashlight
+akarnokd.theplanetcraftermods.misccustomizeflashlight=1.0.0.24|bAsDKEnuT2AKnrYGASt4lm5W6HCc3NCoTKZjEihqTak=|(Misc) Customize Flashlight
 # (Misc) Debug
-akarnokd.theplanetcraftermods.miscdebug=1.0.0.12|qO9aocoEYfUheTjtFCA97OQRDvH1rniHy0S+hR3ysrU=|(Misc) Debug
+akarnokd.theplanetcraftermods.miscdebug=1.0.0.12|9MB69UeEKC5m6U6+1mokKWMqxTsBj8qN1jtNd0MDDS8=|(Misc) Debug
 # (Misc) Mod Enabler
-akarnokd.theplanetcraftermods.miscmodenabler=1.0.0.32|HWw3OfDaF2MA4C6tcAhlOHUvHiUQX5Yn+JtqJrmjQw4=|(Misc) Mod Enabler
+akarnokd.theplanetcraftermods.miscmodenabler=1.0.0.32|0UoGHouZWbBgdLWFEUhBzH5t6MYKrKqwqe891CjgPqo=|(Misc) Mod Enabler
 # (Misc) Plugin Update Checker
-akarnokd.theplanetcraftermods.miscpluginupdatechecker=1.0.0.38|BTd85EfEDQCjeBe495l6EymWXlk/LEo40bDwyL3unq8=|(Misc) Plugin Update Checker
+akarnokd.theplanetcraftermods.miscpluginupdatechecker=1.0.0.38|W4mkUYCSPigmCOaWa84sw5uDk5pLsk7ZpVYLuU8JBsc=|(Misc) Plugin Update Checker
 # (Multi) Player Locator
-akarnokd.theplanetcraftermods.multiplayerlocator=1.0.0.26|62kjIGyCzZRHkD3fzLL4148qJsp/iiY88XZ94mGQfEQ=|(Multi) Player Locator
+akarnokd.theplanetcraftermods.multiplayerlocator=1.0.0.26|P5H3MP+ONW7CAf7LGElYM4PghcMlF7rnR03ni5XkIHE=|(Multi) Player Locator
 # (Perf) Startup
-akarnokd.theplanetcraftermods.perfstartup=1.0.0.35|bRJxRQ0iFJ4JBBl2GpI5PRO0IpqNOs/w5vDKbaozpRU=|(Perf) Startup
+akarnokd.theplanetcraftermods.perfstartup=1.0.0.35|JYUACFL+KYmEC8G4+2nVECqyM7M01XStJ1fYd81Ugtg=|(Perf) Startup
 # (Save) Async Save
-akarnokd.theplanetcraftermods.saveasyncsave=1.0.0.27|m/CePuU0/nWNTx9FIbx2U+1Jy93ERXJcsplMbsEdR/k=|(Save) Async Save
+akarnokd.theplanetcraftermods.saveasyncsave=1.0.0.27|l3QgKVwk0L1L+AO85GYoIxea9owQXnJA36RA78A7DEM=|(Save) Async Save
 # (Save) Auto Backup
-akarnokd.theplanetcraftermods.saveautobackup=1.0.0.31|gaV3fiHshAevIG+LGQfk5WCazfceqQFHzKTvw/G5N6Q=|(Save) Auto Backup
+akarnokd.theplanetcraftermods.saveautobackup=1.0.0.31|oMdDS9diK2tCmP8PCokCu5Z+ATRgZXWDjP3BJ8t1EV0=|(Save) Auto Backup
 # (Save) Auto Save
-akarnokd.theplanetcraftermods.saveautosave=1.0.0.34|sC73sIg8BQtZ18pHmsPLRJLQhv08srdE/gLmY+cEGXo=|(Save) Automatic Save
+akarnokd.theplanetcraftermods.saveautosave=1.0.0.34|c/pjAtjD6Mh438q2fCijkEAFiMwDs5sRengLu9v0n1Q=|(Save) Automatic Save
 # (Save) Quick Save
-akarnokd.theplanetcraftermods.savequicksave=1.0.0.37|UX+lScfAE13APOShGfEJP6Hayvj45CX0pbZSiR8DJy8=|(Save) Quick Save
+akarnokd.theplanetcraftermods.savequicksave=1.0.0.37|mpnnaXj9ai8hV02+VGPPHRXvXmGWxWoojTf75OrFbmU=|(Save) Quick Save
 # (UI) Beacon Text
-akarnokd.theplanetcraftermods.uibeacontext=1.0.0.40|O9PlMb4ggiaxB0qdaBJL5/V8TPx25hzFyyR9tp0l404=|(UI) Beacon Text
+akarnokd.theplanetcraftermods.uibeacontext=1.0.0.40|8SnmsyqjUcYjaZ3OSMBlPlQ9gBLSoKJoOyah6ppxfRQ=|(UI) Beacon Text
 # (UI) Continue
-akarnokd.theplanetcraftermods.uicontinue=1.0.0.47|9J1cSntg7XEZfiL5axv/M4xpFIxayG86uH7cGp7Zdlw=|(UI) Continue
+akarnokd.theplanetcraftermods.uicontinue=1.0.0.47|iVs5q4pemue7orRyHPu088nqk2GPpDQaXry1NffRC20=|(UI) Continue
 # (UI) Customize Inventory Sort Order
-akarnokd.theplanetcraftermods.uicustominventorysortall=1.0.0.32|ZRDEiUw6gdKd1WeRYiYEjeodfTDCpmq+uDBkx6e+6jc=|(UI) Customize Inventory Sort Order
+akarnokd.theplanetcraftermods.uicustominventorysortall=1.0.0.32|EgU7V/iPmvqpZQoEMvw0uLrY7+BrVcVmupDADBGgLLw=|(UI) Customize Inventory Sort Order
 # (UI) Prevent Accidental Deconstruct
-akarnokd.theplanetcraftermods.uideconstructpreventaccidental=1.0.0.34|xphKjgZN4cgbuIPjdQndusixDDaPVXBTami0XOoRK1s=|(UI) Prevent Accidental Deconstruction
+akarnokd.theplanetcraftermods.uideconstructpreventaccidental=1.0.0.34|8fXEVh9tTeqV28O+VK77LGagL5FRkLmPcD2mV6b90uI=|(UI) Prevent Accidental Deconstruction
 # (UI) Hotbar
-akarnokd.theplanetcraftermods.uihotbar=1.0.0.56|uHCwUlSGdT28kI3NCo0s6g8rjj3Dt0NxsYW9y+mhQCI=|(UI) Hotbar
+akarnokd.theplanetcraftermods.uihotbar=1.0.0.56|H9cM0AbiI2Y2wVP9SZ3EHaHTTBX4jkSZuGdYPK2m4jA=|(UI) Hotbar
 # (UI) Inventory Move Multiple Items
-akarnokd.theplanetcraftermods.uiinventorymovemultiple=1.0.0.30|/rdCUWD3Xx0TGpS6mve1z6nuCoj+4mZEngR1zs8ywEs=|(UI) Inventory Move Multiple Items
+akarnokd.theplanetcraftermods.uiinventorymovemultiple=1.0.0.30|MgY5s/QaZddKLqDOCJ5CglRAZKZRJo408slZoziSfSo=|(UI) Inventory Move Multiple Items
 # (UI) Logistic Select All
-akarnokd.theplanetcraftermods.uilogisticselectall=1.0.0.29|nWqjxj+/6RZpw91telfv1NWUmVp0hC0L64ECW8xxuH8=|(UI) Logistic Select All
+akarnokd.theplanetcraftermods.uilogisticselectall=1.0.0.29|AfxCcNh0IwybXe0hPFL/hSYGdv/GQqNgp4PAEccgkh8=|(UI) Logistic Select All
 # (UI) Menu Shortcut Keys
-akarnokd.theplanetcraftermods.uimenushortcutkeys=1.0.0.36|qp/oA8jjk44kb71gf7QZnUCmeeOpwm4zhgiy6ZE0Rcw=|(UI) Menu Shortcut Keys
+akarnokd.theplanetcraftermods.uimenushortcutkeys=1.0.0.36|zWxlfheoNbeMxw2IFkz4eOpuCf1bRFM/n0KoyKZ5inE=|(UI) Menu Shortcut Keys
 # (UI) Mod Config Menu
-akarnokd.theplanetcraftermods.uimodconfigmenu=1.0.0.36|vmndR8bjz6smUGPgoG+Rtj2LA82Qq/ZO+dhle9zmgug=|(UI) Mod Config Menu
+akarnokd.theplanetcraftermods.uimodconfigmenu=1.0.0.36|aeQBunEmL2KDpNBm6Pm+Uute+5iOlgKDWaOnywYiwGo=|(UI) Mod Config Menu
 # (UI) Overview Panel
-akarnokd.theplanetcraftermods.uioverviewpanel=1.0.0.67|vur3QCIte0mMIEFIOsexDVImgVpR74O7RQRPkRzhwN4=|(UI) Overview Panel
+akarnokd.theplanetcraftermods.uioverviewpanel=1.0.0.67|NVq1RtoGZOUaPYuv13jGkgY7f/S7nZG760iylUHjRQA=|(UI) Overview Panel
 # (UI) Pin Recipe to Screen
-akarnokd.theplanetcraftermods.uipinrecipe=1.0.0.51|G1zcA9dqbh7j7RZ4JdFJupWbg37L2gybTFE7795gTRU=|(UI) Pin Recipe to Screen
+akarnokd.theplanetcraftermods.uipinrecipe=1.0.0.51|+UhwhR03qzuU9nojIzG6zt7PaRPyLwo1IKYWoFjNNyc=|(UI) Pin Recipe to Screen
 # (UI) Quick Loot
-akarnokd.theplanetcraftermods.uiquickloot=1.0.0.21|1zeiMoF+lapzB4LKxaNfB+NhWmKKFSSu7ODMSfyZK2A=|(UI) Quick Loot
+akarnokd.theplanetcraftermods.uiquickloot=1.0.0.21|/ySInx37xO/+DEYu7ni8CDYVjMrTy1/8CmDaAP7OQ68=|(UI) Quick Loot
 # (UI) Save When Quitting
-akarnokd.theplanetcraftermods.saveonquit=1.0.0.31|PHI5L19Obrapc5E6DQMMHLz5DVZIaVGkOjFF2Sy8QHo=|(UI) Save When Quitting
+akarnokd.theplanetcraftermods.saveonquit=1.0.0.31|/mlAJ46FKvSC+9N8yVN8MMiD5AK41PDFN1acM/L/ia8=|(UI) Save When Quitting
 # (UI) Show Auto-Crafter Recipe
-akarnokd.theplanetcraftermods.uishowautocrafterrecipe=1.0.0.18|OtM0JQLUnYEo47T2LqSHunnwOW3CrNPAWQM801kfepk=|(UI) Show Auto-Crafter Recipe
+akarnokd.theplanetcraftermods.uishowautocrafterrecipe=1.0.0.18|UdgCddHabBR9p6AQ6eL2JLHi/MUZbIhk8EvLK+V4agM=|(UI) Show Auto-Crafter Recipe
 # (UI) Show Consumable Counts
-akarnokd.theplanetcraftermods.uishowconsumablecount=1.0.0.37|IuC6lLyRVZr0IkY9oSKEv+cM0+0VvDOTRFzfYSxcJOo=|(UI) Show Consumable Counts
+akarnokd.theplanetcraftermods.uishowconsumablecount=1.0.0.37|CQkd9E8c7vkP7RS3Py02x196T94IMLwBub4L/SEBQpc=|(UI) Show Consumable Counts
 # (UI) Show Container Content Info
-akarnokd.theplanetcraftermods.uishowcontainerinfo=1.0.0.39|Cvuu8KTrriIoHamKGLUNACxHgs5poHjwlT+0f5IalgU=|(UI) Show Container Content Info
+akarnokd.theplanetcraftermods.uishowcontainerinfo=1.0.0.39|9WspRZ54oNE5ND+WCRCcaAxeecL1QH8LBpvmucOJBPc=|(UI) Show Container Content Info
 # (UI) Show Crash
-akarnokd.theplanetcraftermods.uishowcrash=1.0.0.32|3rGCWhJj1+bDrbdW85ybOiVwC5HLE7MjciKMXPjXFP4=|(UI) Show Crash
+akarnokd.theplanetcraftermods.uishowcrash=1.0.0.32|kIZFa7LJEnS9D+zVenQLQ5wHQFDSHHtK30OAOHmRejg=|(UI) Show Crash
 # (UI) Show ETA
-akarnokd.theplanetcraftermods.uishoweta=1.0.0.33|R4pMpNnV4H+NS58T4A7H0ROqycEYfsdQaNx/OPnRy1o=|(UI) Show ETA
+akarnokd.theplanetcraftermods.uishoweta=1.0.0.33|b1KTXYF/9g+cKgjeeZUbuiAJ8YSQIgedFbyJCi3HpTM=|(UI) Show ETA
 # (UI) Show Grab N Mine Count
-akarnokd.theplanetcraftermods.uishowgrabnminecount=1.0.0.35|wi5Mnlt1+t+pAClWKIgK1UZReHBBxm2rW/hySonaFHE=|(UI) Show Grab N Mine Count
+akarnokd.theplanetcraftermods.uishowgrabnminecount=1.0.0.35|tUYP46RXI3Z4Vrgkxhii4Vz9k7VyoYeXXnex9aHp/mY=|(UI) Show Grab N Mine Count
 # (UI) Show MultiTool Mode
-akarnokd.theplanetcraftermods.uishowmultitoolmode=1.0.0.32|9o/eRzKd5NiJoHLatBwj0It/+rTXwlUi4VWq2dw7aFI=|(UI) Show MultiTool Mode
+akarnokd.theplanetcraftermods.uishowmultitoolmode=1.0.0.32|6RIOHWDnRzPgiF767wL9JjNfFvkMWyhouAzgv3ROfOc=|(UI) Show MultiTool Mode
 # (UI) Show Player Inventory Counts
-akarnokd.theplanetcraftermods.uishowplayerinventorycount=1.0.0.34|NSbdCVMnKbor1WNbUsRZy7fDoHfvp9kuewFTgM0Cz9g=|(UI) Show Player Inventory Counts
+akarnokd.theplanetcraftermods.uishowplayerinventorycount=1.0.0.34|3mfGs7/UxgEVBcke219/+YgFwBUpnEqUplZuCp4sZz4=|(UI) Show Player Inventory Counts
 # (UI) Show Player Tooltip Item Count
-akarnokd.theplanetcraftermods.uishowplayertooltipitemcount=1.0.0.32|esKAs9mzq2Si1OcDbgi6tT91BvMowhsExyrKFvdq14U=|(UI) Show Player Tooltip Item Count
+akarnokd.theplanetcraftermods.uishowplayertooltipitemcount=1.0.0.32|LgSz2ZU2dRUjK7DxN2GPgHfBw4xEbXaltRm6cvOqmco=|(UI) Show Player Tooltip Item Count
 # (UI) Show Rocket Counts
-akarnokd.theplanetcraftermods.uishowrocketcount=1.0.0.40|JVf86rDzlz5EWWuQ8pSGk8phFT2B8DrXjh58A2iNg+E=|(UI) Show Rocket Counts
+akarnokd.theplanetcraftermods.uishowrocketcount=1.0.0.40|s0KOqyXDOKFacFKtmyWaKEdduZAGtPsZBxfrBcRA25w=|(UI) Show Rocket Counts
 # (UI) Sort Saves On The Load Screen
-akarnokd.theplanetcraftermods.uisortsaves=1.0.0.31|VPVGv7lFVwIADCfn54Yqw2Q5zByYHdnbzr3Vtt2XW74=|(UI) Sort Saves On The Load Screen
+akarnokd.theplanetcraftermods.uisortsaves=1.0.0.31|0taUxpFOqxDMWhj7wpJKyEp7zT88lmS8LGresTjolE8=|(UI) Sort Saves On The Load Screen
 # (UI) Telemetry Font Sizer
-akarnokd.theplanetcraftermods.uitelemetryfontsizer=1.0.0.27|lPfV3ji5r/dHiVvBjR2JmSBlzQF5XiZPhkxKlvvVZCA=|(UI) Telemetry Font Sizer
+akarnokd.theplanetcraftermods.uitelemetryfontsizer=1.0.0.27|YuWJhhs9rUrtYUdDAUv1yKRbQBNAq9xh18g9ZY9upyg=|(UI) Telemetry Font Sizer
 # (UI) Czech Translation
-akarnokd.theplanetcraftermods.uitranslationczech=1.0.0.50|5hgmqRsCyowo7bIBTqnO1PMiiGJOaG/uS2vmiWQ47n8=|(UI) Czech Translation
+akarnokd.theplanetcraftermods.uitranslationczech=1.0.0.50|Zw//tLNKgxTWt8p+VJlH0CoYHUJYhwFGgRwCfbvSERk=|(UI) Czech Translation
 # (UI) English Plus Translation
-akarnokd.theplanetcraftermods.uitranslationenglishplus=1.0.0.8|Tjowj0II8+5nRMfvojszjuXDBaWmK2MQ9Jj8FrASoyg=|(UI) English Plus Translation
+akarnokd.theplanetcraftermods.uitranslationenglishplus=1.0.0.8|o9PpheQMSTz5WHBHb7XIERcB5h7Nr8IQtOuYrVzZmC8=|(UI) English Plus Translation
 # (UI) Estonian Translation
-akarnokd.theplanetcraftermods.uitranslationestonian=1.0.0.55|PxK3N8EFyt50ma/1PdTjIVWrhw7oUNO0k+hOZJePgF0=|(UI) Estonian Translation
+akarnokd.theplanetcraftermods.uitranslationestonian=1.0.0.55|8+z9t7OaZpyi1AEiTEtedbrCJ+rKg9r92Gm18yED1QA=|(UI) Estonian Translation
 # (UI) Hungarian Translation
-akarnokd.theplanetcraftermods.uitranslationhungarian=1.0.1.44|7LWJ5bBIdQplgQFXQNtTQZnEJw1vh0rymxdklVAfInU=|(UI) Hungarian Translation
+akarnokd.theplanetcraftermods.uitranslationhungarian=1.0.1.44|tO04J+I848s8Or/0rgPkTR5RcZaZefW86sw6uxnAY2o=|(UI) Hungarian Translation
 # (UI) Italian Translation
-akarnokd.theplanetcraftermods.uitranslationitalian=1.0.0.47|RE0HMAdHaTS0+paeXuWvB0DhR9v9d4eL6k/bMASqX7o=|(UI) Italian Translation
+akarnokd.theplanetcraftermods.uitranslationitalian=1.0.0.47|6GXAWsLbdLjPXFXrAOPnvJ8RVxyCwVbeO/aAAXFXqX8=|(UI) Italian Translation
 # (UI) Korean Translation
-akarnokd.theplanetcraftermods.uitranslationkorean=1.0.0.36|TpYn8RsvG2RToEmMFmvpdB9W9tPWI9wKT8yT2/lSrwY=|(UI) Korean Translation
+akarnokd.theplanetcraftermods.uitranslationkorean=1.0.0.36|+0QPirkpWVxjVo+ewWImslH7QQDG+8D71qHnsp4Ac/o=|(UI) Korean Translation
 # (UI) Polish Translation
-akarnokd.theplanetcraftermods.uitranslationpolish=1.0.0.82|bVpdw8Fy1LAyH2G2PQmNsstUHt/R5KS6qEy30We1qIw=|(UI) Polish Translation
+akarnokd.theplanetcraftermods.uitranslationpolish=1.0.0.82|U1fPFcJ62PoV8B663sW2EnsHnQpyfYAIuXrhOpyp5EY=|(UI) Polish Translation
 # (UI) Romanian Translation
-akarnokd.theplanetcraftermods.uitranslationromanian=1.0.0.43|659VIaz1Z0m/o+2oSoxoUa/CF43OX0fQNGKu1pkSedQ=|(UI) Romanian Translation
+akarnokd.theplanetcraftermods.uitranslationromanian=1.0.0.43|lEucLK9D6DBf0fkle1//j2kG7yg+yxpx0OMRWRxRIJ8=|(UI) Romanian Translation
 # (UI) Ukrainian Translation
-akarnokd.theplanetcraftermods.uitranslationukrainian=1.0.0.37|jZQwT+McMfW7Dy6J27DZYtJ3O3zzE2pI3GsBJV5Bzoc=|(UI) Ukrainian Translation
+akarnokd.theplanetcraftermods.uitranslationukrainian=1.0.0.37|JwJrUNeIfSfnJHXEqYWSHhv4x7Hjs35OynfKl82cOYA=|(UI) Ukrainian Translation
 # (UI) Unlock History
-akarnokd.theplanetcraftermods.uiunlockhistory=1.0.0.3|6y9YHY/ODLII78xqL0CbRyuGnjyYutTVDmFeqPfnDws=|(UI) Unlock History
+akarnokd.theplanetcraftermods.uiunlockhistory=1.0.0.3|Vsh1rG5gdxzvHqFDsrMLkv+8AXaxK7KGrWLhDbvdurg=|(UI) Unlock History
