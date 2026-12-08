@@ -42,7 +42,9 @@ namespace LibCommon
             "ToxicSpores",
             "Minable-Tungsten",
             "PristineMushroom",
-            "Amber"
+            "Amber",
+            "Minable-Neodymium",
+            "FloatingWater"
         ];
 
         internal static readonly string defaultOres = string.Join(",", defaultOreSet);
@@ -102,7 +104,8 @@ namespace LibCommon
             "Frog13Eggs",
             "Frog14Eggs",
             "Frog15Eggs",
-            "Frog16Eggs"
+            "Frog16Eggs",
+            "Frog17Eggs"     // Magnetaris
         ]);
     }
 }

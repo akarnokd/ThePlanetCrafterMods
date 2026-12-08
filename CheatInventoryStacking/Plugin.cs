@@ -57,6 +57,7 @@ namespace CheatInventoryStacking
         static ConfigEntry<bool> stackPlanetaryDepots;
         static ConfigEntry<bool> stackEcosystems;
         static ConfigEntry<bool> stackIncubatorT2;
+        static ConfigEntry<bool> stackPlasmaCollector;
 
         static ConfigEntry<bool> debugMode;
         static ConfigEntry<bool> debugModeLogMachineGenerator;
@@ -93,6 +94,10 @@ namespace CheatInventoryStacking
             101703877, // fusion generator in the stargate
             101484917, // fusion generator in the luxury cruiser with 3 slots
             107983344, // fusion generator in the lava ship with 2 slots
+            102321054, // magnetaris lightning rod @ 449 400, 748 w/ 3 slots
+            104889720, // magnetaris lightning rod @ 159 401 1252 w/ 1 slot
+            106163012, // magnetaris lightning rod @ 1287 490 1238 w/ 1 slot
+            105013661  // magnetaris lightning rod @ 2382 374 421 w/ 1 slot
         ];
 
         /// <summary>
@@ -129,7 +134,6 @@ namespace CheatInventoryStacking
         static Func<bool> apiTryToCraftInInventoryHandled;
 
         static AccessTools.FieldRef<LogisticManager, bool> fLogisticManagerUpdatingLogisticTasks;
-        static AccessTools.FieldRef<LogisticManager, bool> fLogisticManagerPaused;
         static AccessTools.FieldRef<Inventory, List<WorldObject>> fInventoryWorldObjectsInInventory;
         static AccessTools.FieldRef<MachineGrowerVegetationHarvestable, Inventory> fMachineGrowerVegetationHarvestableSecondInventory;
         static Plugin me;
@@ -194,6 +198,7 @@ namespace CheatInventoryStacking
             stackDetoxifyIn = Config.Bind("General", "StackDetoxifyIn", true, "Toxicity DLC: Stack the input of the Detoxify Machine?");
             stackDetoxifyOut = Config.Bind("General", "StackDetoxifyOut", true, "Toxicity DLC: Stack the output of the Detoxify Machine?");
             stackIncubatorT2 = Config.Bind("General", "StackIncubatorT2", false, "Stack the Incubator T2 output?");
+            stackPlasmaCollector = Config.Bind("General", "StackPlasmaCollectors", true, "Stack Plasma Collectors?");
 
             networkBufferScaling = Config.Bind("General", "NetworkBufferScaling", 1024, "Workaround for the limited vanilla network buffers and too big stack sizes.");
             logisticsTimeLimit = Config.Bind("General", "LogisticsTimeLimit", 5000, "Maximum time allowed to run the logistics calculations per frame, approximately, in microseconds.");
@@ -287,7 +292,6 @@ namespace CheatInventoryStacking
             }
 
             fLogisticManagerUpdatingLogisticTasks = AccessTools.FieldRefAccess<LogisticManager, bool>("_updatingLogisticTasks");
-            fLogisticManagerPaused = AccessTools.FieldRefAccess<LogisticManager, bool>("_paused");
             fInventoryWorldObjectsInInventory = AccessTools.FieldRefAccess<Inventory, List<WorldObject>>("_worldObjectsInInventory");
 
             fMachineGrowerVegetationHarvestableSecondInventory = AccessTools.FieldRefAccess<MachineGrowerVegetationHarvestable, Inventory>("_secondInventory");
