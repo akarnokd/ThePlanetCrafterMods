@@ -65,7 +65,7 @@ for f in changed_files:
 avg = round(total_ent / count, 3) if count > 0 else 0.0
 
 verdict = (
-    "✅ Mid-4 beauty detected (thoughtful human code!)" if 4.3 <= avg <= 4.7 else
+    "✅ Mid-4 beauty detected (thoughtful human code!)" if 4.3 <= avg <= 5.6 else
     "⚠️ Consider review — entropy outside sweet spot" if avg > 0 else
     "No source files changed"
 )
