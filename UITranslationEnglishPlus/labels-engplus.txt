@@ -2234,5 +2234,5 @@ Message_Magnetaris_EndResearch2=If you manage to discover the buried city on thi
 GROUP_NAME_WardenDecipheringCodex=Wardens’ Deciphering Codex
 GROUP_DESC_WardenDecipheringCodex=A Wardens’ deciphering codex. Allows to understand the full extent of the Wardens' knowledge. Place it in an extraction platform container to escape the planet and join the scientists.
 Ui_Reset_Constructions=Reset unlocked crafts and constructions
-Ui_Reset_Constructions_Tooltip=Warning, this setting can't be changed after traveling to the selected planet! Recipes unlocked with the terraforming index will need to be unlocked again. Recipes unlocked with blueprints microchips will stay unlocked.
+Ui_Reset_Constructions_Tooltip=Warning, this setting cannot be changed once you have joined the selected planet, and it will extend the duration of your playthrough! Recipes unlocked via the terraformation index will need to be unlocked again. However, recipes obtained through blueprint chips or blueprints specific to certain planets will remain unlocked. Recommended only for experienced players.
 GROUP_NAME_ReactivableMagnetismStabilizer1=Reactivatable magnetic stabilizer
