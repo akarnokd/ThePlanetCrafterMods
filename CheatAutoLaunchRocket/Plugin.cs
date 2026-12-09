@@ -132,7 +132,7 @@ namespace CheatAutoLaunchRocket
         {
             for (; ; )
             {
-                if (NetworkManager.Singleton?.IsServer ?? true)
+                if (isEnabled.Value && (NetworkManager.Singleton?.IsServer ?? true))
                 {
                     Log("Launch check for " + rockets.Count + " known rockets");
                     var pos = parent.transform.position;
