@@ -70,6 +70,8 @@ namespace CheatAutoSequenceDNA
 
         static ConfigEntry<string> incubatorMushroomId;
 
+        static ConfigEntry<string> incubatorAmberId;
+
         static ConfigEntry<int> range;
 
         static ConfigEntry<bool> debugMode;
@@ -144,6 +146,7 @@ namespace CheatAutoSequenceDNA
             incubatorBacteriaId = Config.Bind("Incubator", "Bacteria", "*Bacteria", "The name of the container(s) where to to look for bacteria samples.");
             incubatorFlowerSeedId = Config.Bind("Incubator", "FlowerSeed", "*FlowerSeed", "The name of the container(s) where to to look for flower seeds.");
             incubatorMushroomId = Config.Bind("Incubator", "Mushroom", "*Mushroom", "The name of the container(s) where to to look for mushroom.");
+            incubatorAmberId = Config.Bind("Incubator", "Amber", "*Amber", "The name of the container(s) where to to look for amber.");
             incubatorUnhide = Config.Bind("Incubator", "Unhide", true, "Unhide the alternative recipes and outputs.");
 
             extractorEnabled = Config.Bind("Extractor", "Enabled", true, "Should the automatic DNA extraction happen?");
@@ -304,6 +307,7 @@ namespace CheatAutoSequenceDNA
                 { "Bacteria", incubatorBacteriaId.Value },
                 { "FlowerSeed", incubatorFlowerSeedId.Value },
                 { "Mushroom", incubatorMushroomId.Value },
+                { "Amber", incubatorAmberId.Value },
 
             };
 
@@ -592,6 +596,10 @@ namespace CheatAutoSequenceDNA
             else if (ingredientGroupId.Contains("Mushroom", StringComparison.Ordinal))
             {
                 return "Mushroom";
+            }
+            else if (ingredientGroupId.Contains("Amber", StringComparison.Ordinal))
+            {
+                return "Amber";
             }
             return "";
         }

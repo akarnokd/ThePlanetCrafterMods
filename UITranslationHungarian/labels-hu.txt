@@ -2242,5 +2242,5 @@ Message_Magnetaris_EndResearch2=Ha sikerül felfedezned az eltemetett várost ez
 GROUP_NAME_WardenDecipheringCodex=Őrzők Visszafejtő Kódexe
 GROUP_DESC_WardenDecipheringCodex=Az Őrzők visszafejtő kódexe. Lehetővé teszi az Őrzők tudásának teljes megértését. Helyezd el a kivonási platformban, hogy csatlakozhass a tudósokhoz.
 Ui_Reset_Constructions=Feloldott gyártás és konstrukciók visszaállítása
-Ui_Reset_Constructions_Tooltip=Figyelem, ez a beállítás nem változtatható meg, miután a kijelölt bolygóra utazol! A terraformálási index-szel feololdott receptek újra feloldatlanokká válnak. A tervrajzok és mikrocsipekkel feloldott receptek feloldva maradnak.
+Ui_Reset_Constructions_Tooltip=Figyelem, ez a beállítás nem változtatható meg, miután csatlakoztál a kiválasztott bolygóhoz és a végigjátszás alatt úgy is marad! A terraformálási index által feloldott recepteket újra fel kell oldanod. Viszont a tervrajzok és mikrocsipek által feloldott, vagy bolygóspecifikus receptek továbbra is elérhetők maradnak. Tapasztalt játékosoknat ajánlott bolygó.
 GROUP_NAME_ReactivableMagnetismStabilizer1=Újraaktiválható mágneses stabilizáló
