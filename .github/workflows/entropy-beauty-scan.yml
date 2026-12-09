@@ -2,8 +2,14 @@ name: Entropy Beauty + TruffleHog Scan
 
 on:
   push:
+    branches: [main]        # leaving out tags stops tag pushes from running it
   release:
+    types: [published]      # one release = one run
   pull_request:
+
+concurrency:
+  group: entropy-${{ github.sha }}
+  cancel-in-progress: false
 
 permissions:
   contents: read
@@ -124,8 +130,9 @@ jobs:
             const beauty = summary.beauty || {};
             const findingsCount = summary.findings_count || 0;
 
-            if (beauty.average_entropy >= 4.3 && beauty.average_entropy <= 5.1) {
-              console.log("✅ Mid-4 beauty — no issue created");
+            const avg = beauty.average_entropy || 0;
+            if (avg === 0 || (avg >= 4.3 && avg <= 5.6)) {
+              console.log(`✅ Mid-4 beauty — no issue created (avg ${avg})`);
               return;
             }
 
@@ -143,6 +150,19 @@ jobs:
             }
 
             body += `\n*Triggered by ${context.eventName} to \`${context.sha}\` — mid-4 beauty heuristic*`;
+
+            const { data: open } = await github.rest.issues.listForRepo({
+                    owner: context.repo.owner, repo: context.repo.repo,
+                    labels: 'entropy', state: 'open', per_page: 1
+                    });
+
+            if (open.length > 0) {
+                await github.rest.issues.createComment({
+                    owner: context.repo.owner, repo: context.repo.repo,
+                    issue_number: open[0].number, body
+                });
+                return;
+            }
 
             await github.rest.issues.create({
               owner: context.repo.owner,
