@@ -13,8 +13,8 @@ namespace LibCommon
     /// </summary>
     internal class GameVersionCheck
     {
-        const string TargetVersion = "2.205";
-        const string TargetVersion2 = "2.206";
+        const string TargetVersion = "2.207";
+        const string TargetVersion2 = "2.208";
 
         static string modName;
 
