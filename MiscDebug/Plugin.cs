@@ -15,6 +15,7 @@ using System.IO;
 using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
+using Unity.Netcode;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -257,5 +258,13 @@ namespace MiscDebug
                 }
             }
         }
+        /*
+        [HarmonyPrefix]
+        [HarmonyPatch(typeof(NetworkSpawnManager), "SpawnNetworkObjectLocallyCommon")]
+        static void NetworkSpawnManager_Spawner(NetworkObject networkObject, ulong networkId)
+        {
+            logger.LogInfo(networkId + " - " + (networkObject?.GetType().ToString() ?? "null"));
+        }
+        */
     }
 }
