@@ -832,6 +832,8 @@ namespace CheatInventoryStacking
                 WorldObject worldObjectViaId = WorldObjectsHandler.Instance.GetWorldObjectViaId(contentIds[i]) 
                     ?? WorldObjectsHandler.Instance.CreateNewWorldObject(GroupsHandler.GetGroupFromHash(content[i]), contentIds[i], null, true);
 
+                worldObjectViaId.ResetPositionAndRotation();
+                worldObjectViaId.SetLockInInventoryTime(0f);
                 list.Add(worldObjectViaId);
             }
             __result = inventoryResult;
