@@ -554,7 +554,7 @@ namespace CheatCraftFromNearbyContainers
             ref bool ____crafting,
             ref bool __result)
         {
-            if (candidateInventories == null)
+            if (candidateInventories == null || playerController == null)
             {
                 return true;
             }
