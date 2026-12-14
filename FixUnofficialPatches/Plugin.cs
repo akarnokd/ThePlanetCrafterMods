@@ -154,13 +154,6 @@ namespace FixUnofficialPatches
         }
 
         [HarmonyPrefix]
-        [HarmonyPatch(typeof(WorldUnitPositioning), nameof(WorldUnitPositioning.UpdateEvolutionPositioning))]
-        static bool WorldUnitPositioning_UpdateEvolutionPositioning(TerraformStage ___startTerraformStage)
-        {
-            return ___startTerraformStage != null;
-        }
-
-        [HarmonyPrefix]
         [HarmonyPatch(typeof(PlayerInputDispatcher), nameof(PlayerInputDispatcher.OnAutoForwardDispatcher))]
         static bool PlayerInputDispatcher_OnAutoForwardDispatcher(PlayerInputDispatcher __instance)
         {
